@@ -1,7 +1,5 @@
-# AlumiaR: 
-### estatística límpida para ser vista até o fundo
+# AlumiaR
 
->Alumiar 
 >(definição de http://www.dicio.com.br/alumiar/)
 
 > do latim: alluminare
